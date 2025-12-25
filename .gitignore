@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.env
+
+# IDE
+.idea/
+.vscode/
+
+# Testing
+.pytest_cache/
+.hypothesis/
+
+# Logs
+*.log
+
+# PDF files (downloaded at runtime)
+*.pdf
+
+# Local config
+.env.local

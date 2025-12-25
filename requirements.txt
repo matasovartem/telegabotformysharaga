@@ -1,0 +1,8 @@
+python-telegram-bot>=20.7
+pdfplumber>=0.10.3
+httpx>=0.25.2
+asyncpg>=0.29.0
+APScheduler>=3.10.4
+hypothesis>=6.92.0
+pytest>=7.4.3
+pytest-asyncio>=0.23.2
